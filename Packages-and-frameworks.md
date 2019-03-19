@@ -1,13 +1,14 @@
-Packages and frameworks to consider
+# Packages and frameworks to consider
 
-Python:
-Numpy, Scipy
-PyTorch
+## Python:
+* Numpy
+* Scipy
+* PyTorch
 
-Scala:
-https://github.com/scalanlp/breeze
-https://github.com/scalanlp
-https://github.com/botkop/scorch
-https://github.com/ctongfei/nexus
-https://www.py4j.org/
+## Scala:
+* https://github.com/scalanlp/breeze
+* https://github.com/scalanlp
+* https://github.com/botkop/scorch
+* https://github.com/ctongfei/nexus
+* https://www.py4j.org/
 
