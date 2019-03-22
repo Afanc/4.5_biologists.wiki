@@ -35,3 +35,6 @@
 	4.	&#9744; Record and output of optimized parameters  
 5.	&#9744; Classification of MNIST test set  
 6.	&#9744; Output of result summary (parameters, accuracy on test set)
+
+**Resources:**
+-     [https://scikit-learn.org/stable/modules/svm.html](https://scikit-learn.org/stable/modules/svm.html)
