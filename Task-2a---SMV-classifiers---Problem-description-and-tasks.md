@@ -37,4 +37,4 @@
 6.	&#9744; Output of result summary (parameters, accuracy on test set)
 
 **Resources:**
--     [https://scikit-learn.org/stable/modules/svm.html](https://scikit-learn.org/stable/modules/svm.html)
+-     https://scikit-learn.org/stable/modules/svm.html
