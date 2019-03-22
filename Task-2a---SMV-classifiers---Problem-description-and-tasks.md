@@ -28,7 +28,7 @@
 	2.	&#9744; RBF (Gaussian)  
 	3.	&#9744; polynomial  
 	4.	&#9744; sigmoid  
-4.	&#9744; Cross-validation  
+4.	&#9744; Cross-validation (run all parameter combinations on training (sub)set) 
 	1.	&#9744; Generation of multiple cross-validation data sets from full training sets  
 	2.	&#9744; Optimization of kernel parameters  
 	3.	&#9744; Output of accuracy during cross-validation  
