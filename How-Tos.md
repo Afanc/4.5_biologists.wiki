@@ -1,4 +1,5 @@
 How to view Graph eXchange Language (*.gxl) files in PyCharm:
+
     1. In PyCharm go to Settings(Preferences)/Editor/"File Types" menu tab.
     2. In "Recognized File Types" panel select "XML".
     3. In "Registered Patterns" panel add (+) new entry "*.gxl"
